@@ -1,0 +1,92 @@
+/* Style de la police de caractère */
+.card.product-card {
+    margin-bottom: 20px;
+    border: none;
+    border-radius: 0;
+    overflow: hidden;
+    position: relative;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    transition: box-shadow 0.3s;
+}
+
+/* Conteneur de l'image avec un effet de zoom */
+.container_img {
+    overflow: hidden;
+    position: relative;
+}
+
+/* Image de la carte */
+.card-img-top {
+    width: 100%;
+}
+
+/* Ajout d'une classe .large à l'image du dernier produit pour ajuster sa taille */
+.card-img-top.large {
+    width: 100%;
+    height: 194px;
+    object-fit: cover;
+}
+
+.card-img-top.long {
+    width: 100%;
+    height: 206px;
+    object-fit: cover;
+}
+
+/*Effet du parallaxe sur la section de classe .ahero*/
+.ahero {
+background-image: url("../images/fond.jpg");
+min-height: 800px;
+/*Effet du parallaxe au défilement*/
+background-attachment: fixed;
+background-position: center;
+background-repeat: no-repeat;
+background-size: cover;
+
+}
+
+/* Positionnement du texte au centre de la section .ahero */
+.hero_text {
+top: 55%;
+bottom: 10%;
+left: 20%;
+right: 20%;
+position: absolute;
+color: white;
+font-size: 50px;
+font-weight: bolder;
+}
+
+/* Optionnel : On ajoute une superposition sombre si nécessaire */
+.container_img::before {
+    content: ''; /* Nécessaire pour créer un pseudo-élément */
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5); /* Superposition noire semi-transparente */
+    z-index: 5; /* Place la superposition au-dessus de l'image */
+    opacity: 0; /* Initialement invisible */
+}
+
+/* Si tu veux afficher la superposition au survol */
+.container_img:hover::before {
+    opacity: 1;
+}
+
+/* Amélioration de l'effet de survol sur toute la carte (en incluant l'image) */
+.card.product-card:hover .card-img-top {
+    transform: scale(1.05);
+    transition-duration: 0.3s;
+}
+
+/*Ajustement de la section A propos du footer*/
+.apropos {
+    padding-left: 70px;
+}
+
+/*Ajustement de la section liens du footer*/
+.liens {
+    padding-left: 90px;
+}

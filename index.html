@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ELEGANCE INTERIEUR</title>
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="asset/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        /* Centre la navbar et espace les éléments */
+        .navbar-nav {
+            margin: auto;
+            /* Centre le menu */
+            gap: 20px;
+            /* Espacement entre les liens */
+        }
+
+        .navbar-brand {
+            margin-right: auto;
+            /* Centre le logo à gauche */
+        }
+
+        /* Ajuste la taille des images du carousel */
+        .carousel-inner img {
+            width: 100%;
+            /* Prend toute la largeur */
+            object-fit: cover;
+            /* Garde un bon cadrage */
+            height: 500px;
+            /* Ajuste la hauteur selon ton besoin */
+        }
+
+        /* Bouton Call To Action */
+        .cta-button {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            background-color: #007bff;
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            font-size: 18px;
+            cursor: pointer;
+            border-radius: 5px;
+            z-index: 10;
+        }
+
+        .cta-button:hover {
+            background-color: #0056b3;
+        }
+
+        /* Footer positionné en bas */
+        .footer-spacer {
+            flex-grow: 1;
+        }
+
+        footer {
+            background-color: #343a40;
+            color: white;
+            padding: 20px 0;
+            margin-top: auto;
+        }
+
+        .product-card img {
+            width: 100%;
+            height: auto;
+        }
+    </style>
+</head>
+
+<body class="d-flex flex-column" style="min-height: 100vh;">
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar navbar-expand-lg bg-body-tertiary">
+            <div class="container">
+                <!-- nom de la boutique -->
+                <a class="navbar-brand mx-auto fw-bold" href="#">ELEGANCE INTERIEUR</a>
+
+                <!-- Bouton mobile -->
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Menu de navigation -->
+                <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+                    <ul class="navbar-nav gap-3">
+                        <li class="nav-item"><a class="nav-link active" href="index.html">Accueil</a></li>
+                        <li class="nav-item"><a class="nav-link active" href="index2.html">Produits</a></li>
+                        <li class="nav-item"><a class="nav-link active" href="index3.html">Paiyement</a></li>
+                        <li class="nav-item"><a class="nav-link active" href="#">FAQ</a></li>
+                    </ul>
+                </div>
+
+                <!-- Icônes à droite -->
+                <div class="d-flex align-items-center gap-3">
+                    <a href="#" class="text-dark">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor"
+                            class="bi bi-cart-check-fill" viewBox="0 0 16 16">
+                            <path
+                                d="M.5 1a.5.5 0 0 0 0 1h1.11l.401 1.607 1.498 7.985A.5.5 0 0 0 4 12h1a2 2 0 1 0 0 4 2 2 0 0 0 0-4h7a2 2 0 1 0 0 4 2 2 0 0 0 0-4h1a.5.5 0 0 0 .491-.408l1.5-8A.5.5 0 0 0 14.5 3H2.89l-.405-1.621A.5.5 0 0 0 2 1zM6 14a1 1 0 1 1-2 0 1 1 0 0 1 2 0m7 0a1 1 0 1 1-2 0 1 1 0 0 1 2 0m-1-.004c-.001-.246-.154-.986-.832-1.664C11.516 10.68 10.289 10 8 10s-3.516.68-4.168 1.332c-.678.678-.83 1.418-.832 1.664z" />
+                        </svg>
+                    </a>
+                    <a href="index3.html" class="text-dark">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor"
+                            class="bi bi-person" viewBox="0 0 16 16">
+                            <path
+                                d="M8 8a3 3 0 1 0 0-6 3 3 0 0 0 0 6m2-3a2 2 0 1 1-4 0 2 2 0 0 1 4 0m4 8c0 1-1 1-1 1H3s-1 0-1-1 1-4 6-4 6 3 6 4m-1-.004c-.001-.246-.154-.986-.832-1.664C11.516 10.68 10.289 10 8 10s-3.516.68-4.168 1.332c-.678.678-.83 1.418-.832 1.664z" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <article>
+        <!-- Section avec une image de fond et un bouton CTA -->
+        <section class="ahero position-relative">
+                    <div class="hero_text">
+                    <h5 class="">Découvrez Nos Nouveaux Produits</h5>
+                    <p class="">Ne ratez pas nos dernières collections !</p>
+                    <a href="index2.html" class="cta-button">Voir nos produits</a>
+                    </div>
+        </section>
+
+        <!-- Section des produits -->
+        <section class="container my-5">
+            <h1 class="text-center mb-4">PROMOTION</h1>
+            <div class="row">
+                <!-- Produit 1 -->
+                <div class="col-12 col-md-4 col-lg-2">
+                    <div class="card product-card">
+                        <div class="container_img"> <img src="images/pr1.jpg" class="card-img-top" alt="Produit 1">
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">XOF 7.000.000</h5>
+                            <p class="card-text"><del>XOF 10.000.000</del></p>
+                            <a href="#" class="btn btn-primary">Ajouter au panier</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-4 col-lg-2">
+                    <div class="card product-card">
+                        <div class="container_img"><img src="images/pr2.jpg" class="card-img-top" alt="Produit 2">
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">XOF 450.000</h5>
+                            <p class="card-text"><del>XOF 550.000</del></p>
+                            <a href="#" class="btn btn-primary">Ajouter au panier</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-4 col-lg-2">
+                    <div class="card product-card">
+                        <div class="container_img">
+                        <img src="images/pr3.jpg" class="card-img-top" alt="Produit 3">
+                    </div>
+                        <div class="card-body">
+                            <h5 class="card-title">XOF 150.000</h5>
+                            <p class="card-text"><del>XOF 2000.000</del></p>
+                            <a href="#" class="btn btn-primary">Ajouter au panier</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-4 col-lg-2">
+                    <div class="card product-card">
+                        <div class="container_img">
+                        <img src="images/pr4.jpg" class="card-img-top" alt="Produit 3">
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">XOF 120.000</h5>
+                            <p class="card-text"><del>XOF 170.000</del></p>
+                            <a href="#" class="btn btn-primary">Ajouter au panier</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-4 col-lg-2">
+                    <div class="card product-card">
+                         <div class="container_img">
+                        <img src="images/pr5.jpg" class="card-img-top" alt="Produit 3">
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">XOF 75.000</h5>
+                            <p class="card-text"><del>XOF 100.000</del></p>
+                            <a href="#" class="btn btn-primary">Ajouter au panier</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-4 col-lg-2">
+                    <div class="card product-card">
+                        <div class="container_img">
+                            <img src="images/pr6.jpg" class="card-img-top large" alt="Produit 3">
+                        </div>
+
+                        <div class="card-body">
+                            <h5 class="card-title">XOF1.500.000</h5>
+                            <p class="card-text"><del>XOF 2.000.000</del> </p>
+                            <a href="#" class="btn btn-primary">Ajouter au panier</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </article>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white pt-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-3">
+                    <p>Abonnez-vous à notre newsletter pour rester informé des nouveautés</p>
+                    <form action="">
+                        <div class="input-group mb-3">
+                            <input type="email" class="form-control" placeholder="Votre adresse email">
+                            <button class="btn btn-primary" type="submit">S'abonner</button>
+                        </div>
+                </div>
+                <div class="col-md-3 apropos">
+                    <h5>À propos</h5>
+                    <p>Transformez espace avec Elegance Intérieur, une collection unique de meuble et d'article de
+                        décoration pour un intérieur élégant et personnalisé</p>
+                </div>
+                <div class="col-md-3 liens">
+                    <h5>Liens rapides</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="text-white text-decoration-none">Accueil</a></li>
+                        <li><a href="#" class="text-white text-decoration-none">À propos</a></li>
+                        <li><a href="#" class="text-white text-decoration-none">Produits</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3">
+                    <h5>Contact</h5>
+                    <p>Email: gaiuskassa9@gmail.com</p>
+                    <p>Téléphone: +229 0191958518</p>
+                </div>
+            </div>
+            <hr class="my-3">
+            <div class="text-center pb-3">
+                <p class="mb-0">© 2025 ELEGANCE INTERIEUR. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
